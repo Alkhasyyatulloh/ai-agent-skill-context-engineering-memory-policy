@@ -1,5 +1,10 @@
 # Context Engineering Memory Policy AI Agent Skill
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+
 A context engineering memory policy skill for AI agent (framework-agnostic) that sets context-engineering policy: what enters context, what persists as memory, and what expires.
 
 This context engineering memory policy is for creators and builders who use AI agent (framework-agnostic) and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable context engineering memory policy workflow instead of improvising each time.
